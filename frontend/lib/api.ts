@@ -38,7 +38,7 @@ export async function getProducts() {
     headers: getHeaders(),
   });
   const data = await res.json();
-  return data.payload || data; // Backend seems to wrap data in payload
+  return data.payload || data; 
 }
 
 export function logout() {
@@ -47,4 +47,4 @@ export function logout() {
 
 export function getToken() {
   return typeof window !== "undefined" ? localStorage.getItem("token") : null;
-}
+}
